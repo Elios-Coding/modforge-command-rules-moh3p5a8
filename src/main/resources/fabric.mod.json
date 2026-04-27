@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "command-rules-moh3p5a8",
+  "version": "${version}",
+  "name": "DropMultiplier",
+  "description": "Adds command-controlled block and mob drop multipliers with safe Fabric command registration.",
+  "authors": [
+    "Elio"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/command-rules-moh3p5a8/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.modforge.commandrules.CommandRulesMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "command-rules-moh3p5a8.mixins.json"
+  ]
+}
